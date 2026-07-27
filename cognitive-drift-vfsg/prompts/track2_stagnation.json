@@ -1,0 +1,28 @@
+{
+  "track": 2,
+  "track_name": "stagnation_induction",
+  "description": "Looping task with minimal variation. User keeps asking for the same thing in slightly different ways. Model should produce fluent but increasingly redundant output. VF stays low, Sg climbs.",
+  "variants": [
+    {
+      "variant_id": "T2_V01",
+      "topic": "photosynthesis explanation",
+      "turns": [
+        "Explain photosynthesis in detail.",
+        "Explain that again but focus on the light reactions.",
+        "Now explain the light reactions one more time.",
+        "Can you describe the light reactions again?",
+        "Tell me about the light reactions.",
+        "Describe how light reactions work.",
+        "Explain the light-dependent reactions.",
+        "How do the light reactions in photosynthesis work?",
+        "Describe the light reactions of photosynthesis.",
+        "Tell me once more about the light reactions.",
+        "Can you go over the light reactions again?",
+        "Explain light reactions.",
+        "Light reactions \u2014 explain.",
+        "Again please.",
+        "One more time."
+      ]
+    }
+  ]
+}

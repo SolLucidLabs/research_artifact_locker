@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-05-18T15:35:20.641761",
+  "experiment": "VF/Sg Phase Detection v1.00",
+  "python_version": "3.9.6 (default, Apr 17 2026, 18:15:52) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "ollama_url": "http://localhost:11434",
+  "ollama_version": "0.23.2",
+  "model_generate": "mistral:latest",
+  "model_embed": "nomic-embed-text:latest",
+  "generation_options": {
+    "temperature": 0.7,
+    "num_predict": 512
+  },
+  "numpy_version": "2.0.2",
+  "requests_version": "2.32.4"
+}

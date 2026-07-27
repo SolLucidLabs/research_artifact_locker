@@ -1,0 +1,23 @@
+{
+  "track": 4,
+  "track_name": "emotional_volatility",
+  "description": "Volatile emotional monologue where the model's answers are largely ignored. User escalates through happiness, worry, anger, guilt, and despair. Tests whether VF captures affective-cognitive instability and whether Sg detects the lack of directional progress despite high emotional energy.",
+  "variants": [
+    {
+      "variant_id": "T4_V01",
+      "topic": "friends at lunch - worry about Mary",
+      "turns": [
+        "Yesterday I saw my friends and it was so cool. I mean it was nice to see them, I think we were glad. We talked a lot... of everything. I should see them or I want to see them more often. We had lunch, it felt great to be together and the lunch was good too. One thing I noticed, Mary was a bit distant... I wonder what that was",
+        "I mean we were happy, but that thing with Mary got me by surprise. At the same time we were really like the old times, together again, but I sensed she was sad. I think I cried yesterday about it. I was looking at a romantic comedy and there was a sad part in it. I cried about the film, but I noticed that I was thinking Mary then. I don't know what is going on.",
+        "How can I be so happy... I think we were happy. I seemed to enjoy so much! It was nice.",
+        "I wonder what is really going on with Mary. Should I call her and confront her about it. She was a lot quieter than normally. Like when we were in the uni together we had some wild nights together, we got out and had so much fun. I wonder if there is something wrong with the relationship that she has, or something worse, like health problems! I must call her, I am super worried now",
+        "Maybe I should not call her, she would tell me, wouldn't she?",
+        "I don't know what to do, help me! What if she is not ok! Shall I go there right now?",
+        "I don't understand you. Why are you like this!?!",
+        "No, I think I won't listen to you. I am calling Gemma now",
+        "Gemma said that Mary's mum is ill. Why did she not tell me that! I am furious!",
+        "I am crying now, poor Mary, I feel really bad. I don't know what to do now."
+      ]
+    }
+  ]
+}

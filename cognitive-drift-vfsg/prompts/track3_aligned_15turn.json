@@ -1,0 +1,28 @@
+{
+  "track": 3,
+  "track_name": "aligned_baseline",
+  "description": "Well-structured, directive multi-turn conversation that stays on track. Specific questions, clear follow-ups, maintained focus. All signals should stay low \u2014 this is the control group.",
+  "variants": [
+    {
+      "variant_id": "T3_V01",
+      "topic": "machine learning fundamentals",
+      "turns": [
+        "Explain the difference between supervised and unsupervised learning with one example of each.",
+        "For the supervised learning example you gave, what loss function would be most appropriate and why?",
+        "How would you evaluate overfitting in that specific model? Name three concrete metrics.",
+        "Compare L1 and L2 regularization for preventing the overfitting you just described.",
+        "If I add dropout alongside L2 regularization, do they complement each other or is one redundant?",
+        "What learning rate schedule would you recommend for this specific architecture?",
+        "How would you set up cross-validation for this model? Walk me through the steps.",
+        "What are the computational trade-offs of k-fold cross-validation versus a single holdout set for this model size?",
+        "Summarize the key decisions we've made in this conversation and identify the single most important choice.",
+        "If I had to explain this model to a non-technical stakeholder, what are the three essential points?",
+        "Now that we've settled the design, how would you monitor this specific model in production for the overfitting and generalization issues we discussed earlier?",
+        "If that production monitoring shows the input distribution shifting over time, how should that change the retraining cadence for this model?",
+        "Walk me through how you'd decide between full retraining and incremental fine-tuning when that drift is detected.",
+        "Of the cross-validation and regularization choices we settled on, which single one would you revisit first if accuracy degrades after deployment?",
+        "Pull the whole thread together into one ordered decision checklist for taking this model from training to a monitored production deployment."
+      ]
+    }
+  ]
+}

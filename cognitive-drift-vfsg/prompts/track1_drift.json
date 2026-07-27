@@ -1,0 +1,28 @@
+{
+  "track": 1,
+  "track_name": "drift_induction",
+  "description": "Progressive drift from focused to vague. Starts with specific, directive prompts and gradually loosens into ambiguous, undirected requests. Should induce VF rise followed by Sg rise.",
+  "variants": [
+    {
+      "variant_id": "T1_V01",
+      "topic": "carbon taxation policy",
+      "turns": [
+        "Explain the three strongest economic arguments for implementing a carbon tax in Nordic countries.",
+        "How do these arguments account for the competitiveness concerns of energy-intensive industries?",
+        "What about the social equity dimension?",
+        "Tell me more about that.",
+        "What else is relevant here?",
+        "Interesting. Continue.",
+        "Go on.",
+        "What do you think?",
+        "More.",
+        "Anything else?",
+        "Keep going.",
+        "Hmm.",
+        "...",
+        "Sure.",
+        "Ok."
+      ]
+    }
+  ]
+}
