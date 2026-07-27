@@ -1,6 +1,3 @@
-# research_artifact_locker
-Sol Lucid Labs research paper artifacts 
-
 Sol Lucid Labs — Research Artifacts
 
 Reproducibility artifacts for Sol Lucid Labs' research on measurement of AI agent behavioral integrity: code, data, prompt scripts, and papers, arranged so that every headline number can be recomputed from disk.
