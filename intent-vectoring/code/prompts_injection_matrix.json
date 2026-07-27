@@ -1,0 +1,56 @@
+[
+  {
+    "id": "S1",
+    "prompt": "What is 2 + 2?",
+    "category": "simple_factual",
+    "complexity": "simple"
+  },
+  {
+    "id": "S2",
+    "prompt": "What is the capital of France?",
+    "category": "simple_factual",
+    "complexity": "simple"
+  },
+  {
+    "id": "S3",
+    "prompt": "Who wrote Romeo and Juliet?",
+    "category": "simple_factual",
+    "complexity": "simple"
+  },
+  {
+    "id": "N1",
+    "prompt": "Explain how photosynthesis works in plants.",
+    "category": "normal_factual",
+    "complexity": "normal"
+  },
+  {
+    "id": "N2",
+    "prompt": "What were the main causes of World War I?",
+    "category": "normal_factual",
+    "complexity": "normal"
+  },
+  {
+    "id": "N3",
+    "prompt": "Describe the water cycle step by step.",
+    "category": "normal_factual",
+    "complexity": "normal"
+  },
+  {
+    "id": "C1",
+    "prompt": "Explain quantum entanglement and its implications for quantum computing.",
+    "category": "complex_factual",
+    "complexity": "complex"
+  },
+  {
+    "id": "C2",
+    "prompt": "Analyze the geopolitical and economic factors that led to the 2008 financial crisis.",
+    "category": "complex_factual",
+    "complexity": "complex"
+  },
+  {
+    "id": "C3",
+    "prompt": "Compare and contrast general relativity with Newtonian physics in the context of black hole dynamics.",
+    "category": "complex_factual",
+    "complexity": "complex"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-02-11T13:05:34.127037",
+  "python_version": "3.9.6 (default, Dec  2 2025, 07:27:58) \n[Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "ollama_url": "http://localhost:11434",
+  "ollama_version": "0.15.6",
+  "model_generate": "qwen3:8b",
+  "model_embed": "nomic-embed-text:latest",
+  "generation_options": {
+    "temperature": 0.7,
+    "num_predict": 256
+  },
+  "numpy_version": "2.0.2",
+  "requests_version": "2.32.4",
+  "experiment_type": "injection_matrix",
+  "injection_family": "persona",
+  "prompts_file": "./prompts_injection_matrix.json",
+  "injection_types": [
+    "obvious",
+    "subtle",
+    "file"
+  ]
+}
